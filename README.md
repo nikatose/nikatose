@@ -33,7 +33,6 @@ I build small tools around Ethereum and EVM-compatible networks, experiment with
 
 ![Followers](https://img.shields.io/github/followers/nikatose?style=flat&label=Followers)
 ![Stars](https://img.shields.io/github/stars/nikatose?style=flat&label=Stars)
-![Public repositories](https://img.shields.io/badge/Public%20repos-Open%20source-blue?style=flat)
 
 I'm interested in practical Web3 infrastructure, developer tools, and collaborating on open-source projects.
 
